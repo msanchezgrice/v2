@@ -28,6 +28,12 @@ v2 push                 # upload to v2.video and print a private link
 
 Run `v2 --help` for every command.
 
+## Review a cut
+
+Open `v2 diff` and choose **Try demo** to compare two sample cuts without changing your project. Drag the divider or focus it and use the arrow keys. **Side by side** keeps both versions visible. Pick a change to play from that moment. In a project, use the version search to find a prompt, compare with the previous render, or choose **More versions** for an older cut.
+
+For a static preview, run `cd web && npm ci && npm run build:demo`. Serve the contents of `web/demo-dist/` at any directory URL. This sample never requests the local project API. The regular build still embeds the review page in the CLI.
+
 ## Build from source
 
 Go (see `go.mod`) and Node 24:

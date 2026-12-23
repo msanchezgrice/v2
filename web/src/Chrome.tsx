@@ -23,8 +23,16 @@ export function Top({
         </a>
       )}
       <nav className="crumbs" aria-label="Breadcrumb">
-        {/* oxlint-disable-next-line jsx-a11y/anchor-is-valid -- "#" is the home route of this hash router */}
-        <a href="#" className="brand">
+        <a
+          href={
+            import.meta.env.MODE === "demo"
+              ? "https://v2.video"
+              : new URLSearchParams(location.search).has("demo")
+                ? "./"
+                : "#"
+          }
+          className="brand"
+        >
           <Logo />
           v2
         </a>
