@@ -1,3 +1,4 @@
 /v2
 /cmd/v2/dist/
 /web/node_modules/
+/web/demo-dist/

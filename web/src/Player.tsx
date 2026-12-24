@@ -40,11 +40,26 @@ export function Scrub({
       aria-valuemax={dur}
       aria-valuenow={t}
       aria-valuetext={mmssd(t)}
+      onKeyDown={(e) => {
+        const targets: Record<string, number> = {
+          Home: 0,
+          End: dur,
+          ArrowLeft: t - 1,
+          ArrowRight: t + 1,
+          ArrowDown: t - 1,
+          ArrowUp: t + 1,
+        };
+        const next = targets[e.key];
+        if (next === undefined) return;
+        e.stopPropagation();
+        e.preventDefault();
+        onSeek(Math.max(0, Math.min(dur, next)));
+      }}
       onPointerDown={(e) => {
         e.currentTarget.setPointerCapture(e.pointerId);
         at(e);
       }}
-      onPointerMove={(e) => e.buttons && at(e)}
+      onPointerMove={(e) => e.buttons && e.currentTarget.hasPointerCapture(e.pointerId) && at(e)}
     >
       <i className="rail" />
       <i className="fill" style={{ width: pc(t) }} />

@@ -557,3 +557,9 @@ Two outside reviewers, given only the code and docs, both said the core is right
 - **No preview-then-confirm on an ordinary sync.** A sync that can go ahead goes ahead. Only a choice v2 can't make for the user stops it.
 - **The refusal says how to watch both:** `v2 diff` plays the versions in this folder, and the ones coming in are on v2.video. `v2 diff` takes no version arguments; it serves the page for the branch the folder is on, which after the refusal is the folder's own versions only.
 - **`--keep`'s three uses are three example lines** (`--keep mine <file>`, `--keep theirs <file>`, `--keep <file>`), since `mine|theirs` on one line read as a third thing to type.
+
+## Reviewing an edit
+
+- **Keep the same players when switching comparisons.** Changing the CSS layout keeps the current frame, buffered ranges and the earlier render's cut alignment. Matching aspect ratios start with a draggable wipe. Different shapes start side by side so a crop is visible.
+- **Use the review controls in the sample.** The sample draws two motion posters at times supplied by the same cut map as real renders. It mounts separately from the project, so visiting the demo never loads a project or submits a comment. The standalone build uses relative assets so it can live under any directory.
+- **Keep the review page local.** The binary embeds the typefaces with the page. Opening a project no longer needs a font request to a third party.

@@ -22,5 +22,5 @@
     "eslint/max-lines-per-function": "off",
     "react/no-array-index-key": "off"
   },
-  "ignorePatterns": ["dist", "node_modules"]
+  "ignorePatterns": ["dist", "demo-dist", "node_modules"]
 }
